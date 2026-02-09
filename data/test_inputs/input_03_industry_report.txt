@@ -1,0 +1,33 @@
+McKinsey Report: 60% Pekerjaan di Indonesia Akan Terpengaruh AI dalam 5 Tahun
+
+McKinsey & Company merilis laporan "The Future of Work in Southeast Asia 2026" dengan temuan mengejutkan tentang dampak AI terhadap pasar kerja Indonesia.
+
+Key findings:
+- 60% pekerjaan di Indonesia akan mengalami transformasi signifikan akibat AI automation
+- 12 juta pekerjaan berisiko tergantikan (bukan hilang total, tapi berubah drastis)
+- Sektor paling terpengaruh: Customer service (78%), Data entry (89%), Basic accounting (71%), Content moderation (82%)
+- Sektor paling aman: Healthcare professionals (15%), Creative strategists (22%), Skilled trades (18%)
+
+Prediksi McKinsey:
+- 2027-2028: Fase "job displacement" - banyak posisi entry-level mulai terotomasi
+- 2029-2030: Fase "job transformation" - muncul hybrid roles yang menggabungkan human + AI
+- 2031+: Fase "new economy" - muncul job categories yang belum ada sekarang
+
+Gap yang mengkhawatirkan:
+Hanya 23% workforce Indonesia yang punya "AI literacy" dasar. Sementara demand untuk "AI-augmented skills" tumbuh 400% per tahun. Ada huge mismatch antara supply dan demand.
+
+Rekomendasi untuk workers:
+- Focus pada skills yang sulit di-automate: critical thinking, emotional intelligence, complex problem-solving
+- Learn to work WITH AI, bukan compete against it
+- Continuous learning is no longer optional
+
+Rekomendasi untuk pemerintah dan perusahaan:
+- Massive reskilling programs
+- Revisi kurikulum pendidikan untuk include AI literacy sejak dini
+- Safety net untuk displaced workers
+
+Response dari pemerintah:
+Kementerian Ketenagakerjaan mengumumkan akan launching "National AI Reskilling Program" dengan target 1 juta workers dalam 2 tahun. Budget: Rp 5 triliun.
+
+Skeptisisme:
+Beberapa economist skeptis apakah program reskilling akan cukup cepat dan efektif untuk mengimbangi pace automation. "This is happening faster than we can adapt," kata Prof. Budi Santoso dari UI.

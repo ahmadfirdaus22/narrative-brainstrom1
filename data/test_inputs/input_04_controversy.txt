@@ -1,0 +1,32 @@
+Kontroversi: Startup Indonesia Gunakan Data Scraping untuk Training AI Tanpa Consent
+
+Investigasi jurnalistik dari Tech in Asia mengungkap bahwa beberapa startup AI Indonesia menggunakan data scraping massal dari social media, forum, dan website lokal untuk melatih model AI mereka - tanpa izin eksplisit dari user.
+
+Yang terekspos:
+- Startup XYZ AI (unnamed, protected by NDA) scraping 50 juta posts dari Twitter/X Indonesia
+- Platform AI writing tool menggunakan artikel dari media online Indonesia tanpa lisensi
+- Chatbot lokal di-training dengan data percakapan dari grup WhatsApp dan Telegram (leaked via third-party app)
+
+Defense dari pelaku industri:
+"Data yang publicly available itu legally grey area. Kita tidak melanggar hukum karena belum ada regulasi jelas di Indonesia tentang data scraping untuk AI training," kata CEO startup AI (yang minta anonymous).
+
+Counter-argument:
+Privacy advocates berargumen bahwa "publicly available" tidak sama dengan "consent to use for commercial AI training." Banyak user posting di social media dengan ekspektasi limited audience, bukan untuk dijadikan training data.
+
+Precedent dari luar negeri:
+- EU: GDPR sudah melarang data scraping tanpa consent
+- US: Beberapa lawsuit sedang berjalan (NY Times vs OpenAI, Getty Images vs Stability AI)
+- Jepang: Ada exception untuk AI training, tapi dengan banyak conditions
+
+Dilema untuk Indonesia:
+Kalau regulasi terlalu strict → startup lokal susah compete dengan global players yang punya data advantage
+Kalau terlalu loose → hak privasi warga negara tidak terlindungi
+
+Expert opinion:
+"Indonesia butuh 'third way' - regulasi yang protect privacy tapi juga enable innovation. Look at Singapore's approach," kata Dr. Sarah Kusuma, tech policy researcher.
+
+Impact ke user:
+Kemungkinan besar data konversasi, opini, atau even foto kita sudah dipakai untuk training AI tanpa kita sadar. Pertanyaannya: should we care? Dan kalau ya, apa yang bisa kita lakukan?
+
+Industry response:
+Beberapa startup mulai announce "ethical AI commitments" dan transparency reports tentang data sourcing mereka. Tapi skeptics bilang ini hanya PR move.

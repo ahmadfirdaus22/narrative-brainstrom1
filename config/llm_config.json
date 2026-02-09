@@ -1,0 +1,38 @@
+{
+  "agent_a": {
+    "provider": "openrouter",
+    "model": "google/gemini-2.0-flash-001",
+    "temperature": 0.2,
+    "description": "Parietal Lobe - Fast filtering, large context, very cheap"
+  },
+  "agent_b": {
+    "provider": "openrouter",
+    "model": "deepseek/deepseek-chat",
+    "temperature": 0.4,
+    "description": "Prefrontal Cortex - Strategic reasoning, price-to-performance king"
+  },
+  "agent_c": {
+    "provider": "openrouter",
+    "model": "anthropic/claude-3-haiku",
+    "temperature": 0.8,
+    "description": "Cerebral Cortex - Creative writing, human-like prose"
+  },
+  "agent_d": {
+    "provider": "openrouter",
+    "model": "meta-llama/llama-3.3-70b-instruct",
+    "temperature": 0.6,
+    "description": "Limbic System - Emotional nuance, objective quality control"
+  },
+  "agent_e": {
+    "provider": "openrouter",
+    "model": "meta-llama/llama-3.1-8b-instruct",
+    "temperature": 1.0,
+    "description": "Audience Simulator - Cheap, varied netizen reactions"
+  },
+  "baseline": {
+    "provider": "openrouter",
+    "model": "anthropic/claude-3-haiku",
+    "temperature": 0.7,
+    "description": "Baseline comparison - same tier as writer for fair comparison"
+  }
+}

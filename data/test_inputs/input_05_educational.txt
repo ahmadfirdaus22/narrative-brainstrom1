@@ -1,0 +1,51 @@
+Explainer: Apa Itu "Retrieval-Augmented Generation" (RAG) dan Kenapa Penting?
+
+RAG adalah salah satu teknologi AI yang lagi hot banget di industri, tapi kebanyakan orang belum paham apa itu dan kenapa penting.
+
+Definisi basic:
+Retrieval-Augmented Generation (RAG) adalah teknik yang menggabungkan dua hal:
+1. Retrieval: Sistem mencari informasi relevan dari database/knowledge base
+2. Generation: AI language model (seperti GPT) generate jawaban berdasarkan informasi yang di-retrieve
+
+Analogi sederhana:
+- LLM biasa = kamu jawab pertanyaan ujian based on apa yang kamu ingat dari belajar (might be outdated atau salah)
+- RAG = kamu jawab ujian sambil boleh buka catatan (lebih akurat dan up-to-date)
+
+Masalah yang RAG solve:
+Problem #1: LLM punya "knowledge cutoff" - mereka cuma tahu info sampai tanggal tertentu saat di-training
+Problem #2: Hallucination - LLM suka "mengada-ada" kalau tidak tahu jawaban
+Problem #3: Domain-specific knowledge - LLM general tidak tahu detail spesifik company/industry kamu
+
+Contoh real-world use case:
+- Customer service chatbot yang bisa jawab pertanyaan based on company's internal documentation
+- Research assistant yang bisa cite specific papers dan sources
+- Personal knowledge assistant yang access notes dan documents kamu
+
+Bagaimana RAG bekerja (simplified):
+1. User tanya: "Apa kebijakan cuti perusahaan kita?"
+2. Retrieval system search di company handbook → find relevant section
+3. LLM baca section itu → generate answer: "Kebijakan cuti adalah..."
+4. System bisa even kasih citation/source
+
+Keuntungan RAG:
+✅ Lebih akurat - based on actual documents, bukan "hallucination"
+✅ Always up-to-date - tinggal update database, no need retrain whole model
+✅ Transparent - bisa trace answer ke source document
+✅ Cost-effective - no need fine-tune expensive model
+
+Challenges:
+❌ Quality depends on retrieval - kalau search-nya jelek, answer juga jelek
+❌ Latency - ada extra step (retrieve dulu, baru generate)
+❌ Infrastructure complexity - butuh both search engine dan LLM
+
+Tech stack typical:
+- Vector database: Pinecone, Weaviate, Chroma
+- Embedding model: OpenAI Ada, Sentence Transformers
+- LLM: GPT-4, Claude, Llama
+- Framework: LangChain, LlamaIndex
+
+Why you should care:
+Kalau kamu build AI application (chatbot, assistant, dll), RAG is basically table stakes sekarang. Pure LLM without retrieval = outdated approach.
+
+Future trend:
+Next evolution: "Agentic RAG" - di mana AI tidak hanya retrieve sekali, tapi bisa multi-step reasoning (retrieve → think → retrieve lagi → think → answer). Think of it as AI yang bisa "research" seperti manusia.

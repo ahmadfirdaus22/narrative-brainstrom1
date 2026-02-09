@@ -1,0 +1,19 @@
+# Narrative Engine POC - Dependencies
+
+# LangChain Core
+langchain>=0.1.0
+langchain-core>=0.1.0
+
+# LLM Provider Integration (OpenRouter via OpenAI-compatible API)
+langchain-openai>=0.0.5
+
+# Environment Variables Management
+python-dotenv>=1.0.0
+
+# Streamlit Web Interface
+streamlit>=1.31.0
+plotly>=5.18.0
+pandas>=2.0.0
+
+# Utilities
+typing-extensions>=4.5.0

@@ -1,0 +1,18 @@
+Indonesia Resmi Luncurkan Regulasi AI Pertama di ASEAN
+
+Jakarta, 7 Februari 2026 - Pemerintah Indonesia hari ini resmi meluncurkan Peraturan Presiden (Perpres) tentang Tata Kelola Kecerdasan Buatan, menjadikan Indonesia negara pertama di ASEAN yang memiliki regulasi komprehensif tentang AI.
+
+Perpres ini mencakup beberapa poin penting:
+- Kewajiban transparansi untuk semua sistem AI yang digunakan di sektor publik
+- Pembentukan Badan Pengawas AI Nasional di bawah Kementerian Komunikasi dan Informatika
+- Larangan penggunaan AI untuk surveillance massal tanpa izin pengadilan
+- Kewajiban audit berkala untuk AI yang digunakan dalam pengambilan keputusan kritis (kesehatan, keuangan, hukum)
+- Persyaratan data lokal untuk pelatihan AI yang melibatkan data pribadi warga negara Indonesia
+
+Menteri Komunikasi dan Informatika menyatakan bahwa regulasi ini bertujuan melindungi hak digital warga negara sambil tetap mendorong inovasi. "Kami tidak ingin menghambat perkembangan teknologi, tapi juga tidak bisa membiarkan AI berkembang tanpa pengawasan yang jelas," ujarnya.
+
+Asosiasi Perusahaan Teknologi Indonesia memberikan respons beragam. Beberapa startup AI lokal mengkhawatirkan beban compliance yang berat, sementara perusahaan besar menyambut positif adanya kejelasan regulasi.
+
+Para ahli hukum teknologi menilai regulasi ini cukup progresif namun implementasinya akan menjadi tantangan besar. Beberapa pasal masih memerlukan aturan turunan yang lebih detail.
+
+Regulasi ini akan mulai berlaku efektif 6 bulan setelah pengesahan, memberikan waktu bagi pelaku industri untuk menyesuaikan sistem mereka.
